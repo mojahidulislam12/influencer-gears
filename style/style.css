@@ -1,0 +1,124 @@
+body{
+    border: 2px solid red;
+    max-width: 1440px;
+    height: 3306px;
+    margin: 0 auto;
+}
+/* Share */
+.display-flex{
+    display: flex;
+}
+/* Headers section : navbar banner */
+/* Navbar */
+.navbar{
+    border: 1px solid black;
+    justify-content: space-between;
+    align-items: center;
+   
+    
+}
+.navbar .nav-text{
+    margin-left: 120px;
+}
+.navbar ul{
+    gap:34px;
+    margin-right: 120px;
+}
+.navbar li {
+    list-style: none;
+}
+.navbar a{
+    text-decoration: none;
+}
+.navbar h3{
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #3A3A3A;
+}
+.navbar a{
+    font-size: 1rem;
+    font-weight: 600;
+    color: #3A3A3A;
+}
+
+/* Banner */
+.banner{
+    border: 1px solid red;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+.banner .banner-container1{
+    border: 1px solid blue;
+    width: 582px;
+    height: 270px;
+    margin-left: 118px;
+    margin-top: 10px;
+    
+   
+}
+.banner-container1 .banner-text1{
+    font-size: 3.25rem;
+    font-weight: 700;
+    color: #3A3A3A;
+    line-height: 70px;
+    margin-bottom: 16px;
+}
+.banner-container1 .banner-text2{
+    font-size: 1rem;
+    font-weight: 600;
+    color: #3A3A3A;
+    margin-bottom: 16px;
+    
+}
+.btn1{
+    width: 196px;
+    height: 44px;
+    border-radius: 41px;
+    background-color: #E02C6D;
+    color: #FFFFFF;
+}
+.banner .banner-container2{
+   border: 1px solid aquamarine;
+    margin-left: 121px;
+    width: 440px;
+    height: 410px;
+}
+.banner-container2 img{
+    width: 100%;
+}
+/* Icons section */
+.icons{
+    border: 1px solid violet;
+    max-width:1110px ;
+    /* height: 110px; */
+    margin-left: 165px;
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+    align-items: center;
+    margin-top: 80px;
+}
+/* Popular collection */
+.popular-collection{
+
+    max-width: 1095px;
+    border: 1px solid burlywood;
+    margin: 0 auto;
+   
+    
+}
+.popular-collection .items{
+    border: 1px solid black;
+    width: 310px;
+    height: 476px;
+    padding: 15px;
+    
+}
+.popular{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+.items img{
+    width: 300px;
+    height: 256px;
+}
